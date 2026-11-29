@@ -1,0 +1,96 @@
+{
+ "tema": "multas irregulares",
+ "stories": [
+  {
+   "tipo": "bom_dia",
+   "titulo": "Boa segunda",
+   "texto": "Boa segunda! Hoje o papo é sobre multa irregular, aquela que veio com erro e muita gente paga sem nem conferir.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "cafe",
+   "assunto": "bom dia multas irregulares",
+   "noticia": 0,
+   "bloco": 1,
+   "link": ""
+  },
+  {
+   "tipo": "pergunta",
+   "titulo": "Multa de radar sempre vale?",
+   "texto": "Chegou multa de radar e você pagou na hora, sem olhar nada? Às 11h30 tem uns pontos que valem a pena conferir antes. Fica por aqui.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "cor:escuro",
+   "assunto": "pergunta sobre multa de radar",
+   "noticia": 0,
+   "bloco": 1,
+   "link": ""
+  },
+  {
+   "tipo": "multa_irregular",
+   "titulo": "Multa irregular: você sabe o que é?",
+   "texto": "É a multa que não seguiu as regras do Código de Trânsito: erro no auto, prazo vencido ou equipamento fora da regra. Hoje, três pontos que pouca gente lembra.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "viatura-transito",
+   "assunto": "abertura segunda multas irregulares",
+   "noticia": 0,
+   "bloco": 2,
+   "link": ""
+  },
+  {
+   "tipo": "multa_irregular",
+   "titulo": "Radar também tem regra",
+   "texto": "Começando pelo radar: o medidor de velocidade precisa de verificação periódica do Inmetro. Sem isso em dia, a multa pode ser questionada.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "cor:bordo",
+   "assunto": "radar e verificação do Inmetro",
+   "noticia": 0,
+   "bloco": 2,
+   "link": ""
+  },
+  {
+   "tipo": "dica",
+   "titulo": "E se não era você dirigindo?",
+   "texto": "Agora, o que pouca gente sabe: o dono do carro tem 30 dias da notificação da autuação para indicar quem dirigia. Sem isso, a infração fica com ele.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "chave-do-carro",
+   "assunto": "indicação do condutor em 30 dias",
+   "noticia": 0,
+   "bloco": 2,
+   "link": ""
+  },
+  {
+   "tipo": "dica",
+   "titulo": "E se você já pagou?",
+   "texto": "Pagar não impede recorrer. Se a penalidade for cancelada, o valor volta pra você. O prazo da defesa vem na notificação e não é menor que 30 dias.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "cor:limao",
+   "assunto": "pagar e recorrer com devolução",
+   "noticia": 0,
+   "bloco": 2,
+   "link": ""
+  },
+  {
+   "tipo": "multa_irregular",
+   "titulo": "Resumindo",
+   "texto": "Radar precisa de verificação do Inmetro, a indicação do condutor tem prazo e dá pra recorrer mesmo depois de pagar. Conferir faz diferença.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "dúvidas? manda no direct",
+   "fundo": "notebook-mesa",
+   "assunto": "resumo da segunda multas irregulares",
+   "noticia": 0,
+   "bloco": 2,
+   "link": ""
+  }
+ ]
+}

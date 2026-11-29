@@ -31,18 +31,27 @@
   "abertura domingo CNH suspensa",
   "suspensão por soma de pontos",
   "infrações com suspensão direta",
-  "resumo do domingo CNH suspensa"
+  "resumo do domingo CNH suspensa",
+  "bom dia multas irregulares",
+  "pergunta sobre multa de radar",
+  "abertura segunda multas irregulares",
+  "radar e verificação do Inmetro",
+  "indicação do condutor em 30 dias",
+  "pagar e recorrer com devolução",
+  "resumo da segunda multas irregulares"
  ],
  "dias": [
   "2026-11-27",
   "2026-11-28",
-  "2026-11-29"
+  "2026-11-29",
+  "2026-11-30"
  ],
  "temas": [
   "multas irregulares",
   "Lei Seca",
   "CNH cassada",
-  "CNH suspensa"
+  "CNH suspensa",
+  "multas irregulares"
  ],
  "links": [
   {
@@ -72,6 +81,10 @@
   "carro-por-dentro",
   "cafe",
   "chave-do-carro",
-  "blitz-noite"
+  "blitz-noite",
+  "cafe",
+  "viatura-transito",
+  "chave-do-carro",
+  "notebook-mesa"
  ]
 }
