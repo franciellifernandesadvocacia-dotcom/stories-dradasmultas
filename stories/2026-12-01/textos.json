@@ -1,0 +1,96 @@
+{
+ "tema": "Lei Seca",
+ "stories": [
+  {
+   "tipo": "bom_dia",
+   "titulo": "Boa terça",
+   "texto": "Bom dia! Dezembro começou e com ele as festas. Por isso, hoje o papo é sobre Lei Seca. Pega o café e vem comigo.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "cafe",
+   "assunto": "bom dia tema Lei Seca",
+   "noticia": 0,
+   "bloco": 1,
+   "link": ""
+  },
+  {
+   "tipo": "pergunta",
+   "titulo": "Bebeu e a blitz parou: e aí?",
+   "texto": "Se a blitz parar você depois de beber, sabe tudo o que pode acontecer? Não é só a multa. Às 11h30 eu explico, passo a passo.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "bebida-gelada",
+   "assunto": "pergunta sobre consequências da blitz",
+   "noticia": 0,
+   "bloco": 1,
+   "link": ""
+  },
+  {
+   "tipo": "lei_seca",
+   "titulo": "Lei Seca: o que está em jogo",
+   "texto": "Dirigir sob influência de álcool é infração gravíssima. E as consequências vão bem além do bolso. Vamos ver uma por uma?",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "lei-seca-chave-e-copo",
+   "assunto": "abertura terça Lei Seca",
+   "noticia": 0,
+   "bloco": 2,
+   "link": ""
+  },
+  {
+   "tipo": "lei_seca",
+   "titulo": "Primeiro: na hora da blitz",
+   "texto": "Além da autuação, a lei prevê o recolhimento da CNH e a retenção do veículo. Ou seja: a viagem pode terminar ali mesmo.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "blitz-noite",
+   "assunto": "recolhimento da CNH e veículo",
+   "noticia": 0,
+   "bloco": 2,
+   "link": ""
+  },
+  {
+   "tipo": "lei_seca",
+   "titulo": "Depois: multa e tempo sem dirigir",
+   "texto": "A multa é multiplicada por 10: R$ 2.934,70. E vem a suspensão do direito de dirigir por 12 meses. Recusar o bafômetro tem as mesmas penalidades.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "cor:escuro",
+   "assunto": "multa dez vezes e suspensão",
+   "noticia": 0,
+   "bloco": 2,
+   "link": ""
+  },
+  {
+   "tipo": "dica",
+   "titulo": "E existe direito de defesa?",
+   "texto": "Sim. A suspensão passa por processo administrativo. O prazo da defesa vem na notificação e não pode ser menor que 30 dias. Depois ainda cabe JARI e CETRAN.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "notebook-mesa",
+   "assunto": "processo e prazo de defesa",
+   "noticia": 0,
+   "bloco": 2,
+   "link": ""
+  },
+  {
+   "tipo": "lei_seca",
+   "titulo": "Resumindo",
+   "texto": "Álcool e direção: CNH recolhida, carro retido, multa de R$ 2.934,70 e 12 meses de suspensão. Bebeu, não dirija. E leia sempre a notificação com atenção.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "dúvidas? manda no direct",
+   "fundo": "cor:bordo",
+   "assunto": "resumo da terça Lei Seca",
+   "noticia": 0,
+   "bloco": 2,
+   "link": ""
+  }
+ ]
+}

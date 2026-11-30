@@ -38,20 +38,29 @@
   "radar e verificação do Inmetro",
   "indicação do condutor em 30 dias",
   "pagar e recorrer com devolução",
-  "resumo da segunda multas irregulares"
+  "resumo da segunda multas irregulares",
+  "bom dia tema Lei Seca",
+  "pergunta sobre consequências da blitz",
+  "abertura terça Lei Seca",
+  "recolhimento da CNH e veículo",
+  "multa dez vezes e suspensão",
+  "processo e prazo de defesa",
+  "resumo da terça Lei Seca"
  ],
  "dias": [
   "2026-11-27",
   "2026-11-28",
   "2026-11-29",
-  "2026-11-30"
+  "2026-11-30",
+  "2026-12-01"
  ],
  "temas": [
   "multas irregulares",
   "Lei Seca",
   "CNH cassada",
   "CNH suspensa",
-  "multas irregulares"
+  "multas irregulares",
+  "Lei Seca"
  ],
  "links": [
   {
@@ -85,6 +94,11 @@
   "cafe",
   "viatura-transito",
   "chave-do-carro",
+  "notebook-mesa",
+  "cafe",
+  "bebida-gelada",
+  "lei-seca-chave-e-copo",
+  "blitz-noite",
   "notebook-mesa"
  ]
 }
