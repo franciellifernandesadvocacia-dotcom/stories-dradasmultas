@@ -45,14 +45,22 @@
   "recolhimento da CNH e veículo",
   "multa dez vezes e suspensão",
   "processo e prazo de defesa",
-  "resumo da terça Lei Seca"
+  "resumo da terça Lei Seca",
+  "bom dia tema CNH cassada",
+  "pergunta sobre motivos da cassação",
+  "abertura quarta CNH cassada",
+  "reincidência em doze meses cassa",
+  "condenação por crime de trânsito",
+  "prazo de volta e defesa",
+  "resumo da quarta CNH cassada"
  ],
  "dias": [
   "2026-11-27",
   "2026-11-28",
   "2026-11-29",
   "2026-11-30",
-  "2026-12-01"
+  "2026-12-01",
+  "2026-12-02"
  ],
  "temas": [
   "multas irregulares",
@@ -60,7 +68,8 @@
   "CNH cassada",
   "CNH suspensa",
   "multas irregulares",
-  "Lei Seca"
+  "Lei Seca",
+  "CNH cassada"
  ],
  "links": [
   {
@@ -99,6 +108,10 @@
   "bebida-gelada",
   "lei-seca-chave-e-copo",
   "blitz-noite",
-  "notebook-mesa"
+  "notebook-mesa",
+  "cafe",
+  "chave-do-carro",
+  "justica",
+  "carro-por-dentro"
  ]
 }

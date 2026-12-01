@@ -1,0 +1,96 @@
+{
+ "tema": "CNH cassada",
+ "stories": [
+  {
+   "tipo": "bom_dia",
+   "titulo": "Boa quarta",
+   "texto": "Boa quarta! Café na mão? Hoje o papo é sobre CNH cassada: quando acontece e o que vem depois.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "cafe",
+   "assunto": "bom dia tema CNH cassada",
+   "noticia": 0,
+   "bloco": 1,
+   "link": ""
+  },
+  {
+   "tipo": "pergunta",
+   "titulo": "Você sabe quando a CNH é cassada?",
+   "texto": "Muita gente confunde cassação com suspensão. Pensa aí: o que pode fazer alguém perder a habilitação? Às 11h30 tem a resposta.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "cor:escuro",
+   "assunto": "pergunta sobre motivos da cassação",
+   "noticia": 0,
+   "bloco": 1,
+   "link": ""
+  },
+  {
+   "tipo": "cnh_cassada",
+   "titulo": "CNH cassada: o que significa?",
+   "texto": "Cassar é cancelar o direito de dirigir. É mais sério que a suspensão: não dá pra só esperar um prazo e voltar. Vamos ver o caminho.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "chave-do-carro",
+   "assunto": "abertura quarta CNH cassada",
+   "noticia": 0,
+   "bloco": 2,
+   "link": ""
+  },
+  {
+   "tipo": "cnh_cassada",
+   "titulo": "Repetir a infração em 12 meses",
+   "texto": "Uma das hipóteses: repetir em 12 meses certas infrações, como Lei Seca, recusa ao bafômetro, racha ou manobras perigosas.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "cor:bordo",
+   "assunto": "reincidência em doze meses cassa",
+   "noticia": 0,
+   "bloco": 2,
+   "link": ""
+  },
+  {
+   "tipo": "cnh_cassada",
+   "titulo": "E as outras hipóteses?",
+   "texto": "Ser condenado na Justiça por crime de trânsito. E a mais conhecida: dirigir com a CNH suspensa. E depois, como fica?",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "justica",
+   "assunto": "condenação por crime de trânsito",
+   "noticia": 0,
+   "bloco": 2,
+   "link": ""
+  },
+  {
+   "tipo": "dica",
+   "titulo": "E depois da cassação?",
+   "texto": "Só após 2 anos dá pra pedir nova CNH, refazendo os exames desde o início. Mas antes de cassar há processo administrativo, com direito de defesa.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "carro-por-dentro",
+   "assunto": "prazo de volta e defesa",
+   "noticia": 0,
+   "bloco": 2,
+   "link": ""
+  },
+  {
+   "tipo": "dica",
+   "titulo": "Resumindo",
+   "texto": "Reincidir em certas infrações, dirigir suspenso ou ser condenado por crime de trânsito pode cassar a CNH. Depois, 2 anos e tudo do zero.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "dúvidas? manda no direct",
+   "fundo": "cor:limao",
+   "assunto": "resumo da quarta CNH cassada",
+   "noticia": 0,
+   "bloco": 2,
+   "link": ""
+  }
+ ]
+}
