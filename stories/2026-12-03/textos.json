@@ -1,0 +1,96 @@
+{
+ "tema": "CNH suspensa",
+ "stories": [
+  {
+   "tipo": "bom_dia",
+   "titulo": "Boa quinta",
+   "texto": "Quinta chegou! Hoje o papo é sobre CNH suspensa. Mas antes, um aviso importante pra quem está com a carteira vencida.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "cafe",
+   "assunto": "bom dia quinta suspensão",
+   "noticia": 0,
+   "bloco": 1,
+   "link": ""
+  },
+  {
+   "tipo": "noticia",
+   "titulo": "CNH vencida desde junho: prorrogação acaba dia 9/12",
+   "texto": "Segundo o ND Mais, quem tem CNH ou ACC vencida entre 5/6 e 8/12 só tem esta semana: a prorrogação do Contran vale até 9 de dezembro. Depois, volta a tolerância de 30 dias do Código de Trânsito.",
+   "fonte": "ND Mais · 02/12",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "cor:papel",
+   "assunto": "fim da prorrogação CNH vencida",
+   "noticia": 3,
+   "bloco": 1,
+   "link": "https://ndmais.com.br/transito/motoristas-com-cnh-vencida-desde-junho-tem-ultima-semana-para-aproveitar-validade-estendida-antes-de-multa-de-r-29347-e-7-pontos/"
+  },
+  {
+   "tipo": "noticia",
+   "titulo": "E o que isso muda pra você?",
+   "texto": "Se sua CNH venceu nesse período, se organize pra renovar. Passada a tolerância, dirigir com ela vencida dá multa de R$ 293,47 e 7 pontos. A medida não valia pra CNH suspensa ou cassada.",
+   "fonte": "ND Mais · 02/12",
+   "comentario": "E o que leva uma CNH a ser suspensa? Às 11h30 eu explico.",
+   "rodape": "",
+   "fundo": "cor:escuro",
+   "assunto": "renovar antes da tolerância acabar",
+   "noticia": 3,
+   "bloco": 1,
+   "link": "https://ndmais.com.br/transito/motoristas-com-cnh-vencida-desde-junho-tem-ultima-semana-para-aproveitar-validade-estendida-antes-de-multa-de-r-29347-e-7-pontos/"
+  },
+  {
+   "tipo": "pergunta",
+   "titulo": "Sua CNH pode ser suspensa?",
+   "texto": "Muita gente só descobre quando chega a notificação. Hoje vou mostrar, passo a passo, como a suspensão acontece e o que vem depois. Vamos lá?",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "chave-do-carro",
+   "assunto": "abertura quinta CNH suspensa",
+   "noticia": 0,
+   "bloco": 2,
+   "link": ""
+  },
+  {
+   "tipo": "cnh_suspensa",
+   "titulo": "Os dois caminhos da suspensão",
+   "texto": "1) Somar pontos em 12 meses: 20 com 2 ou mais gravíssimas, 30 com 1, 40 sem nenhuma. 2) Infração que já prevê suspensão, como Lei Seca ou racha.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "cor:bordo",
+   "assunto": "dois caminhos até suspensão",
+   "noticia": 0,
+   "bloco": 2,
+   "link": ""
+  },
+  {
+   "tipo": "cnh_suspensa",
+   "titulo": "E quanto tempo dura?",
+   "texto": "Por pontos, de 6 meses a 1 ano. Se reincidir em 12 meses, de 8 meses a 2 anos. E nada é automático: tem processo administrativo, com direito de defesa.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "justica",
+   "assunto": "duração e direito de defesa",
+   "noticia": 0,
+   "bloco": 2,
+   "link": ""
+  },
+  {
+   "tipo": "dica",
+   "titulo": "Resumindo",
+   "texto": "Vem por pontos ou por certas infrações, sempre com processo e defesa. Pra voltar: cumprir o prazo e fazer a reciclagem. Dirigir suspenso leva à cassação.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "dúvidas? manda no direct",
+   "fundo": "cor:limao",
+   "assunto": "resumo da quinta CNH suspensa",
+   "noticia": 0,
+   "bloco": 2,
+   "link": ""
+  }
+ ]
+}

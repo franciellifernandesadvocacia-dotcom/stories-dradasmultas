@@ -1,7 +1,8 @@
 {
  "noticias": [
   "Bêbado, na contramão e com a CNH suspensa no Paraná",
-  "MT teve 111 mortes no trânsito em outubro"
+  "MT teve 111 mortes no trânsito em outubro",
+  "CNH vencida desde junho: prorrogação acaba dia 9/12"
  ],
  "assuntos": [
   "abertura sexta multas irregulares",
@@ -52,7 +53,14 @@
   "reincidência em doze meses cassa",
   "condenação por crime de trânsito",
   "prazo de volta e defesa",
-  "resumo da quarta CNH cassada"
+  "resumo da quarta CNH cassada",
+  "bom dia quinta suspensão",
+  "fim da prorrogação CNH vencida",
+  "renovar antes da tolerância acabar",
+  "abertura quinta CNH suspensa",
+  "dois caminhos até suspensão",
+  "duração e direito de defesa",
+  "resumo da quinta CNH suspensa"
  ],
  "dias": [
   "2026-11-27",
@@ -60,7 +68,8 @@
   "2026-11-29",
   "2026-11-30",
   "2026-12-01",
-  "2026-12-02"
+  "2026-12-02",
+  "2026-12-03"
  ],
  "temas": [
   "multas irregulares",
@@ -69,7 +78,8 @@
   "CNH suspensa",
   "multas irregulares",
   "Lei Seca",
-  "CNH cassada"
+  "CNH cassada",
+  "CNH suspensa"
  ],
  "links": [
   {
@@ -83,6 +93,12 @@
    "titulo": "MT teve 111 mortes no trânsito em outubro",
    "fonte": "Só Notícias · 27/11",
    "link": "https://www.sonoticias.com.br/geral/mortes-no-transito-em-mato-grosso-tem-leve-aumento-em-outubro-cuiaba-e-sinop-lideram/"
+  },
+  {
+   "dia": "2026-12-03",
+   "titulo": "CNH vencida desde junho: prorrogação acaba dia 9/12",
+   "fonte": "ND Mais · 02/12",
+   "link": "https://ndmais.com.br/transito/motoristas-com-cnh-vencida-desde-junho-tem-ultima-semana-para-aproveitar-validade-estendida-antes-de-multa-de-r-29347-e-7-pontos/"
   }
  ],
  "fotos": [
@@ -112,6 +128,9 @@
   "cafe",
   "chave-do-carro",
   "justica",
-  "carro-por-dentro"
+  "carro-por-dentro",
+  "cafe",
+  "chave-do-carro",
+  "justica"
  ]
 }
