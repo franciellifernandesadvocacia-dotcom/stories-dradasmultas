@@ -1,0 +1,96 @@
+{
+ "tema": "multas irregulares",
+ "stories": [
+  {
+   "tipo": "bom_dia",
+   "titulo": "Boa sexta",
+   "texto": "Boa sexta! Hoje o papo é sobre multa irregular, aquela que vem com erro. Às 11h30 tem a sequência completa por aqui.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "cafe",
+   "assunto": "bom dia sexta multa irregular",
+   "noticia": 0,
+   "bloco": 1,
+   "link": ""
+  },
+  {
+   "tipo": "pergunta",
+   "titulo": "Você confere sua notificação?",
+   "texto": "Quando chega uma notificação de multa, você lê com calma ou já separa o dinheiro pra pagar? Tem detalhe ali que faz diferença.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "cor:rosa",
+   "assunto": "pergunta sobre ler a notificação",
+   "noticia": 0,
+   "bloco": 1,
+   "link": ""
+  },
+  {
+   "tipo": "multa_irregular",
+   "titulo": "Multa com erro tem saída?",
+   "texto": "Nem toda multa que chega está certinha. Quando o auto de infração ou a notificação tem falha, a multa pode ser considerada irregular.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "viatura-transito",
+   "assunto": "abertura sexta multas irregulares",
+   "noticia": 0,
+   "bloco": 2,
+   "link": ""
+  },
+  {
+   "tipo": "multa_irregular",
+   "titulo": "O que o auto precisa trazer",
+   "texto": "Tipo da infração; local, data e hora; placa, marca e espécie do veículo; órgão e agente que autuou. Dado errado ou faltando pode tornar a multa irregular.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "cor:papel",
+   "assunto": "dados obrigatórios do auto",
+   "noticia": 0,
+   "bloco": 2,
+   "link": ""
+  },
+  {
+   "tipo": "multa_irregular",
+   "titulo": "Agora, o prazo que pouca gente sabe",
+   "texto": "A notificação de autuação tem que ser expedida em até 30 dias da infração. Se sair depois disso, o auto deve ser arquivado.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "carro-por-dentro",
+   "assunto": "expedição da notificação em 30 dias",
+   "noticia": 0,
+   "bloco": 2,
+   "link": ""
+  },
+  {
+   "tipo": "dica",
+   "titulo": "E como se contesta?",
+   "texto": "Primeiro vem a defesa prévia, com prazo escrito na notificação, nunca menor que 30 dias. Depois, recurso à JARI e, em seguida, ao CETRAN (ou CONTRANDIFE).",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "cor:bordo",
+   "assunto": "caminho defesa prévia JARI CETRAN",
+   "noticia": 0,
+   "bloco": 2,
+   "link": ""
+  },
+  {
+   "tipo": "multa_irregular",
+   "titulo": "Resumindo",
+   "texto": "Chegou notificação? Confira os dados do auto e a data em que foi expedida. Se houver erro, existe caminho para contestar, sempre dentro do prazo.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "dúvidas? manda no direct",
+   "fundo": "justica",
+   "assunto": "resumo da sexta multas irregulares",
+   "noticia": 0,
+   "bloco": 2,
+   "link": ""
+  }
+ ]
+}

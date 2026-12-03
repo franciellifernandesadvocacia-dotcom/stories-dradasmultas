@@ -60,7 +60,14 @@
   "abertura quinta CNH suspensa",
   "dois caminhos até suspensão",
   "duração e direito de defesa",
-  "resumo da quinta CNH suspensa"
+  "resumo da quinta CNH suspensa",
+  "bom dia sexta multa irregular",
+  "pergunta sobre ler a notificação",
+  "abertura sexta multas irregulares",
+  "dados obrigatórios do auto",
+  "expedição da notificação em 30 dias",
+  "caminho defesa prévia JARI CETRAN",
+  "resumo da sexta multas irregulares"
  ],
  "dias": [
   "2026-11-27",
@@ -69,7 +76,8 @@
   "2026-11-30",
   "2026-12-01",
   "2026-12-02",
-  "2026-12-03"
+  "2026-12-03",
+  "2026-12-04"
  ],
  "temas": [
   "multas irregulares",
@@ -79,7 +87,8 @@
   "multas irregulares",
   "Lei Seca",
   "CNH cassada",
-  "CNH suspensa"
+  "CNH suspensa",
+  "multas irregulares"
  ],
  "links": [
   {
@@ -131,6 +140,10 @@
   "carro-por-dentro",
   "cafe",
   "chave-do-carro",
+  "justica",
+  "cafe",
+  "viatura-transito",
+  "carro-por-dentro",
   "justica"
  ]
 }
