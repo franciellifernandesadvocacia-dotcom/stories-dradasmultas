@@ -1,0 +1,96 @@
+{
+ "tema": "Lei Seca",
+ "stories": [
+  {
+   "tipo": "bom_dia",
+   "titulo": "Bom dia",
+   "texto": "Sábado de dezembro, época de confraternização. Hoje o papo é sobre Lei Seca: o que acontece com quem bebe e dirige.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "cafe",
+   "assunto": "bom dia sábado Lei Seca",
+   "noticia": 0,
+   "bloco": 1,
+   "link": ""
+  },
+  {
+   "tipo": "pergunta",
+   "titulo": "Recusar o bafômetro livra da multa?",
+   "texto": "Muita gente acha que dizer não ao teste evita problema. Será mesmo? Às 11h30 tem a resposta, com o que a lei diz sobre isso.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "cor:escuro",
+   "assunto": "pergunta sobre recusar bafômetro",
+   "noticia": 0,
+   "bloco": 1,
+   "link": ""
+  },
+  {
+   "tipo": "lei_seca",
+   "titulo": "Lei Seca: o que vale saber",
+   "texto": "Fim de ano é época de festa. Bora entender, em poucos passos, o que a lei prevê para quem dirige sob influência de álcool.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "lei-seca-chave-e-copo",
+   "assunto": "abertura sábado Lei Seca",
+   "noticia": 0,
+   "bloco": 2,
+   "link": ""
+  },
+  {
+   "tipo": "lei_seca",
+   "titulo": "Recusar o teste não livra",
+   "texto": "Recusar o bafômetro (art. 165-A) tem as mesmas penalidades de dirigir sob efeito de álcool: multa de R$ 2.934,70 e suspensão de 12 meses.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "cor:bordo",
+   "assunto": "recusa ao bafômetro mesmas penalidades",
+   "noticia": 0,
+   "bloco": 2,
+   "link": ""
+  },
+  {
+   "tipo": "lei_seca",
+   "titulo": "E se acontecer de novo?",
+   "texto": "Repetir em 12 meses dobra a multa: R$ 5.869,40. E essa repetição no prazo de 12 meses está entre os casos que levam à cassação da CNH.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "blitz-noite",
+   "assunto": "reincidência dobra multa e cassa",
+   "noticia": 0,
+   "bloco": 2,
+   "link": ""
+  },
+  {
+   "tipo": "lei_seca",
+   "titulo": "A parte que pouca gente sabe",
+   "texto": "Dependendo do resultado do teste, o caso também pode ser crime (art. 306). E condenação por crime de trânsito é um dos motivos de cassação.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "cor:papel",
+   "assunto": "quando vira crime art. 306",
+   "noticia": 0,
+   "bloco": 2,
+   "link": ""
+  },
+  {
+   "tipo": "lei_seca",
+   "titulo": "Resumindo",
+   "texto": "Beber e dirigir ou recusar o teste: multa de R$ 2.934,70 e 12 meses de suspensão. Repetir em 12 meses dobra a multa. Se beber, deixe a direção com outra pessoa.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "dúvidas? manda no direct",
+   "fundo": "chave-do-carro",
+   "assunto": "resumo do sábado Lei Seca",
+   "noticia": 0,
+   "bloco": 2,
+   "link": ""
+  }
+ ]
+}
