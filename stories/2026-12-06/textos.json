@@ -1,0 +1,96 @@
+{
+ "tema": "CNH cassada",
+ "stories": [
+  {
+   "tipo": "bom_dia",
+   "titulo": "Bom dia",
+   "texto": "Domingo de descanso e café na mão. Hoje o papo é sobre CNH cassada: o que é e por que ela é diferente da suspensa.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "cafe",
+   "assunto": "bom dia domingo CNH cassada",
+   "noticia": 0,
+   "bloco": 1,
+   "link": ""
+  },
+  {
+   "tipo": "pergunta",
+   "titulo": "Suspensa e cassada são a mesma coisa?",
+   "texto": "Muita gente usa as duas palavras como se fossem iguais. Não são. Uma é um afastamento por prazo. A outra obriga a recomeçar a habilitação.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "cor:escuro",
+   "assunto": "pergunta suspensa ou cassada",
+   "noticia": 0,
+   "bloco": 1,
+   "link": ""
+  },
+  {
+   "tipo": "cnh_cassada",
+   "titulo": "CNH cassada: o que significa?",
+   "texto": "Cassação é quando o direito de dirigir é retirado. Para voltar, não basta esperar: a pessoa precisa tirar a habilitação de novo, desde o começo.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "chave-do-carro",
+   "assunto": "abertura domingo CNH cassada",
+   "noticia": 0,
+   "bloco": 2,
+   "link": ""
+  },
+  {
+   "tipo": "cnh_cassada",
+   "titulo": "Suspensa x cassada: a diferença",
+   "texto": "Na suspensa, a pessoa cumpre o prazo, faz o curso de reciclagem com prova e volta a dirigir. Na cassada, é preciso refazer todo o processo.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "cor:papel",
+   "assunto": "diferença entre suspensão e cassação",
+   "noticia": 0,
+   "bloco": 2,
+   "link": ""
+  },
+  {
+   "tipo": "cnh_cassada",
+   "titulo": "O erro que transforma suspensão em cassação",
+   "texto": "Agora, a parte que pouca gente sabe: dirigir com a CNH suspensa é infração gravíssima e leva à cassação. O problema que era temporário fica bem maior.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "carro-por-dentro",
+   "assunto": "dirigir suspenso leva à cassação",
+   "noticia": 0,
+   "bloco": 2,
+   "link": ""
+  },
+  {
+   "tipo": "cnh_cassada",
+   "titulo": "E depois da cassação?",
+   "texto": "Só depois de 2 anos dá para pedir nova habilitação, refazendo os exames do início. E a cassação passa por processo administrativo, com direito de defesa.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "",
+   "fundo": "cor:bordo",
+   "assunto": "recomeçar habilitação após dois anos",
+   "noticia": 0,
+   "bloco": 2,
+   "link": ""
+  },
+  {
+   "tipo": "dica",
+   "titulo": "Resumindo",
+   "texto": "Suspensa: prazo, reciclagem e volta. Cassada: 2 anos e habilitação do zero. E quem dirige durante a suspensão pode ir de uma para a outra.",
+   "fonte": "",
+   "comentario": "",
+   "rodape": "dúvidas? manda no direct",
+   "fundo": "justica",
+   "assunto": "resumo do domingo CNH cassada",
+   "noticia": 0,
+   "bloco": 2,
+   "link": ""
+  }
+ ]
+}
